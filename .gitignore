@@ -1,0 +1,32 @@
+# Ignore IDE files
+.vscode
+.idea
+
+# Ignore Python cache and prebuilt things
+.cache
+__pycache__
+*.egg-info
+*.pyc
+build
+_build
+dist
+.pytest_cache
+
+# Ignore the Environment
+env
+.tox
+venv
+.venv 
+.python-version
+
+# Ignore coverage reports
+.coverage
+.coverage.*
+coverage.xml
+
+# Ignore test reports
+.test-reports
+test-reports
+
+# Ignore root testing sql files
+/test*.sql
